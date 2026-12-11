@@ -1,0 +1,19 @@
+# Test execution output
+.pytest_cache/
+test-results/
+
+# Playwright diagnostics
+screenshots/
+videos/
+traces/
+
+# Generated reports
+reports/
+allure-results/
+allure-report/
+
+# Execution logs
+logs/
+
+# General artifacts
+artifacts/
